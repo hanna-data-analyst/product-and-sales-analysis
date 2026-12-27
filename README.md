@@ -4,6 +4,10 @@
 
 This project presents product, cost and sales analysis using Microsoft Excel. The main goal was to check data quality, identify business trends and provide recommendations based on data.
 
+## Dashboard
+
+![Product and Sales Dashboard](dashboard.png)
+
 ## Dataset
 
 The analysis is based on five related tables:
@@ -15,6 +19,13 @@ The analysis is based on five related tables:
 | ProductSubcategory | 37 |
 | ProductCostHistory | 395 |
 | TransactionHistory | 113,443 |
+
+### Data Source
+
+Microsoft AdventureWorks2022 sample database, 
+provided in Excel format by Titus P R on Kaggle.
+
+[Original dataset](https://www.kaggle.com/datasets/tituspr/adventureworks2022-excel-format)
 
 ## Tools and Skills
 
