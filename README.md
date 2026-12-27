@@ -27,6 +27,8 @@ provided in Excel format by Titus P R on Kaggle.
 
 [Original dataset](https://www.kaggle.com/datasets/tituspr/adventureworks2022-excel-format)
 
+Original Microsoft data license: [MIT License](DATA_LICENSE.txt).
+
 ## Tools and Skills
 
 - Microsoft Excel
